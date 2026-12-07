@@ -1,0 +1,19 @@
+{
+  "name": "postdeputy",
+  "displayName": "PostDeputy",
+  "version": "0.2.0",
+  "description": "Plan, write and schedule social posts in your brand voice, and draft replies to comments. Every post and reply waits for your approval in PostDeputy.",
+  "author": {
+    "name": "Limenzy Technologies Pvt Ltd"
+  },
+  "homepage": "https://postdeputy.com/ai-assistants",
+  "repository": "https://github.com/postdeputy/postdeputy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "brand voice",
+    "approval",
+    "comments"
+  ]
+}

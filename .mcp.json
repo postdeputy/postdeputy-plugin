@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postdeputy": {
+      "type": "http",
+      "url": "https://mcp.postdeputy.com/mcp"
+    }
+  }
+}

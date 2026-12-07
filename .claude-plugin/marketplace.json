@@ -1,0 +1,12 @@
+{
+  "name": "postdeputy",
+  "description": "The PostDeputy plugin for Claude Code.",
+  "owner": { "name": "Limenzy Technologies Pvt Ltd" },
+  "plugins": [
+    {
+      "name": "postdeputy",
+      "source": "./",
+      "description": "Plan, write and schedule social posts in your brand voice, and draft replies to comments."
+    }
+  ]
+}
